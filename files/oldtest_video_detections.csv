@@ -1,0 +1,8 @@
+srno,masterfp,referencefp,date,time,channelid,channel,starttime,endtime,duration,confidence,labelid,labeltype,AdMasterID,programid
+1,,,2026-05-07,00:00:46,1010,Armenia TV,00:00:46,00:00:50,4.0,0.94,2,Ad,cake,
+2,,,2026-05-07,00:01:53,1010,Armenia TV,00:01:53,00:01:58,5.0,0.95,2,Ad,perfume,
+3,,,2026-05-07,00:04:44,1010,Armenia TV,00:04:44,00:04:49,5.0,0.95,2,Ad,mek,
+4,,,2026-05-07,00:05:56,1010,Armenia TV,00:05:56,00:06:00,4.0,0.96,2,Ad,berry,
+5,,,2026-05-07,00:07:32,1010,Armenia TV,00:07:32,00:07:37,5.0,0.95,2,Ad,lameron,
+6,,,2026-05-07,00:08:54,1010,Armenia TV,00:08:54,00:08:58,4.0,0.95,2,Ad,MG Hector,
+7,,,2026-05-07,00:10:26,1010,Armenia TV,00:10:26,00:10:31,5.0,0.96,2,Ad,icell,

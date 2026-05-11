@@ -1,0 +1,26 @@
+matching:
+  model_name: ViT-B/32
+  # Start threshold: score a frame must hit to BEGIN a new detection.
+  # Do NOT lower below 0.90 — false positives increase sharply below that.
+  threshold: 0.91
+  # Number of CONSECUTIVE frames that must all score >= threshold
+  # before a detection is confirmed. This is the #1 anti-false-positive guard.
+  # 3 = 3 seconds at 1 FPS. Raise to 4 or 5 if still getting noise.
+  confirmation_frames: 3
+  min_frames: 2
+
+paths:
+  input_dir: ../input_videos
+  log_dir: logs
+  output_dir: output
+  prototypes_dir: prototypes
+
+processing:
+  process_every_n_frames: 5
+  show_live: false
+
+roi:
+  x_end: 1.0
+  x_start: 0.0028
+  y_end: 0.9479
+  y_start: 0.8073
